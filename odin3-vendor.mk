@@ -7,6 +7,7 @@ PRODUCT_SOONG_NAMESPACES += \
 
 PRODUCT_COPY_FILES += \
     vendor/ayn/odin3/proprietary/vendor/etc/display/qdcm_calib_data_icna3520_amoled_panel_with_DSC.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/qdcm_calib_data_icna3520_amoled_panel_with_DSC.json \
+    vendor/ayn/odin3/proprietary/vendor/etc/sensors/config/pakala_qmc6308_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/pakala_qmc6308_0.json \
     vendor/ayn/odin3/proprietary/vendor/etc/sensors/config/pakala_qmi8658_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/pakala_qmi8658_0.json \
     vendor/ayn/odin3/proprietary/vendor/firmware/adsp.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/adsp.b00 \
     vendor/ayn/odin3/proprietary/vendor/firmware/adsp.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/adsp.b01 \
